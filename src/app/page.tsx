@@ -137,6 +137,9 @@ export default function Home() {
                 >
                   Load Demo Captions
                 </button>
+                <p className="text-xs text-gray-500 mt-2">
+                  Note: Real transcription requires FFmpeg. Install with: <code className="bg-gray-100 px-1 rounded">brew install ffmpeg</code>
+                </p>
               </div>
               {captions.length > 0 && (
                 <div className="mt-4 p-3 bg-green-50 border border-green-200 rounded-lg">

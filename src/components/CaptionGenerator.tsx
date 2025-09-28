@@ -96,9 +96,14 @@ export const CaptionGenerator: React.FC<CaptionGeneratorProps> = ({
       )}
       
       {isGenerating && (
-        <p className="text-sm text-gray-600 text-center">
-          This may take a few minutes for longer videos...
-        </p>
+        <div className="space-y-2">
+          <p className="text-sm text-gray-600 text-center">
+            This may take a few minutes for longer videos...
+          </p>
+          <p className="text-xs text-gray-500 text-center">
+            Converting video to audio format and processing with AI...
+          </p>
+        </div>
       )}
     </div>
   );

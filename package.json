@@ -17,6 +17,8 @@
     "@remotion/openai-whisper": "^4.0.354",
     "@remotion/player": "^4.0.354",
     "@remotion/renderer": "^4.0.354",
+    "@types/fluent-ffmpeg": "^2.1.27",
+    "fluent-ffmpeg": "^2.1.3",
     "lucide-react": "^0.544.0",
     "next": "15.5.4",
     "react": "19.1.0",
